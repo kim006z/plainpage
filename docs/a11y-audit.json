@@ -1,0 +1,96 @@
+{
+  "app": {
+    "buttons": 6,
+    "buttons_without_name": [],
+    "lang": "en",
+    "textarea_labelled": true,
+    "colors": {
+      "bodyBg": "rgb(243, 238, 225)",
+      "bodyColor": "rgb(24, 34, 46)",
+      "btnBg": "rgb(14, 107, 92)",
+      "btnColor": "rgb(255, 255, 255)",
+      "hintColor": "rgb(85, 96, 110)",
+      "lang": "en",
+      "textareaLabelled": true
+    },
+    "exported_bytes": 9712
+  },
+  "reading_copy": {
+    "network_requests": [
+      "file:///tmp/plainpage-export-photosynthesis.html"
+    ],
+    "network_request_count": 1,
+    "outline": {
+      "lang": "en",
+      "h1": [
+        "Photosynthesis"
+      ],
+      "h2": [
+        "Why It Matters",
+        "Light and Dark Reactions",
+        "Review Questions",
+        "Words to know"
+      ],
+      "paragraphs": 5,
+      "listItems": 2,
+      "glossaryTerms": 9,
+      "buttons": [
+        {
+          "id": "t-smaller",
+          "name": "A−"
+        },
+        {
+          "id": "t-bigger",
+          "name": "A+"
+        },
+        {
+          "id": "t-space",
+          "name": "More space"
+        },
+        {
+          "id": "t-contrast",
+          "name": "High contrast"
+        },
+        {
+          "id": "t-read",
+          "name": "Read aloud"
+        },
+        {
+          "id": "t-print",
+          "name": "Print"
+        }
+      ],
+      "skipLink": true,
+      "main": true
+    },
+    "tab_order": [
+      "skip-link",
+      "t-smaller",
+      "t-bigger",
+      "t-space",
+      "t-contrast",
+      "t-read",
+      "t-print",
+      "BODY",
+      "skip-link",
+      "t-smaller"
+    ],
+    "before_toggle": {
+      "size": "18px",
+      "bg": "rgb(251, 248, 241)",
+      "color": "rgb(28, 36, 48)",
+      "lh": "28.8px"
+    },
+    "after_toggle": {
+      "size": "23.4px",
+      "bg": "rgb(11, 15, 20)",
+      "color": "rgb(248, 250, 252)",
+      "lh": "46.8px",
+      "contrast": "true"
+    },
+    "phone_320": {
+      "scrollWidth": 320,
+      "innerWidth": 320
+    }
+  }
+}

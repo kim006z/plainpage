@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlainPage — paste a handout, get an accessible lesson</title>
+<meta name="description" content="PlainPage audits a teacher's handout for reading barriers and rebuilds it as one accessible HTML lesson: shorter sentences, plain words, headings, a glossary, text-size, spacing, contrast and read-aloud controls. Works offline.">
+<link rel="stylesheet" href="src/style.css?v=1">
+</head>
+<body>
+
+<a class="skip" href="#handout">Skip to the handout box</a>
+
+<header class="topbar">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+      <rect x="4" y="3" width="26" height="34" rx="4" fill="none" stroke="#18222e" stroke-width="2.4"/>
+      <rect x="9" y="10" width="16" height="3.2" rx="1.6" fill="#0e6b5c"/>
+      <rect x="9" y="17" width="16" height="2.4" rx="1.2" fill="#b9ae94"/>
+      <rect x="9" y="23" width="11" height="2.4" rx="1.2" fill="#b9ae94"/>
+      <circle cx="30" cy="29" r="8" fill="#0e6b5c"/>
+      <path d="M26.4 29.2l2.5 2.5 4.6-5.2" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div class="brand-text">
+      <strong>PlainPage</strong>
+      <span>handout → accessible lesson</span>
+    </div>
+  </div>
+  <div class="topbar-actions">
+    <button class="btn" id="btn-copy" type="button">Copy reading text</button>
+    <button class="btn btn-primary" id="btn-download" type="button">Download accessible HTML</button>
+  </div>
+</header>
+
+<main class="layout" id="main">
+
+  <section class="pane pane-left" aria-labelledby="page-title">
+    <div class="pane-head">
+      <h1 id="page-title">Paste a handout.<br>Get a page <em>everyone</em> can read.</h1>
+      <p class="sub">PlainPage finds what blocks a reader in a teacher's text and rebuilds it as <strong>one HTML lesson</strong>: shorter sentences, plain words, real headings, a glossary, text-size, spacing, contrast and read-aloud controls — with no account, no server and no network.</p>
+    </div>
+
+    <div class="examples" id="sample-chips" role="group" aria-label="Sample handouts"></div>
+
+    <label class="field-label" for="handout">The handout, as plain text</label>
+    <textarea id="handout" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="build-hint"></textarea>
+
+    <div class="build-row">
+      <button class="btn btn-primary btn-big" id="btn-build" type="button">Audit &amp; rebuild →</button>
+      <span class="hint" id="build-hint" aria-live="polite"></span>
+    </div>
+
+    <section class="report" id="report" aria-live="polite" aria-label="Barrier report"></section>
+
+    <section class="changes-panel" id="changes" aria-label="Changes made"></section>
+  </section>
+
+  <aside class="pane pane-right" aria-labelledby="preview-title">
+    <div class="head-row">
+      <h2 id="preview-title">The reading copy</h2>
+      <span class="badge" id="file-facts">waiting for a handout</span>
+    </div>
+    <div class="preview-shell">
+      <iframe id="preview" title="Accessible reading copy preview" sandbox="allow-scripts"></iframe>
+    </div>
+    <p class="preview-caption">This preview is the exact file you download — same HTML, CSS and script inside one page. No fonts, images or scripts are fetched from anywhere.</p>
+  </aside>
+
+</main>
+
+<footer class="page-foot">PlainPage · built for AccessED Hacks · MIT licence · source and tests in the repository</footer>
+
+<script src="src/engine.js?v=1"></script>
+<script src="data/samples.js?v=1"></script>
+<script src="src/app.js?v=1"></script>
+</body>
+</html>
