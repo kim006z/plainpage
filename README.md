@@ -8,7 +8,7 @@ Built for **AccessED Hacks 2026** (Education · Social Good · Beginner Friendly
 
 - **Live app:** https://kim006z.github.io/plainpage/
 - **Source:** https://github.com/kim006z/plainpage
-- **Demo video:** <!-- DEMO_LINK -->
+- **Demo video:** https://youtu.be/xTd7QfUMvBs (1:25, closed captions via transcript in the description)
 - **Thumbnail:** `docs/thumbnail.png` (1350 × 900)
 
 ## The barrier
